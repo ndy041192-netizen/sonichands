@@ -1,0 +1,5 @@
+{
+  "name": "SonicHands - AI Musical Play",
+  "description": "An interactive musical playground where your hand movements create beautiful sounds using AI-powered camera tracking.",
+  "requestFramePermissions": ["camera"]
+}
